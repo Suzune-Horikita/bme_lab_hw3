@@ -1,0 +1,72 @@
+BCI EEG Classification - Group Evaluation
+============================================================
+
+Starting Leave-One-Subject-Out (LOSO) Cross-Validation...
+Found 3 subjects. Loading data...
+ - b12901046: Successfully loaded 219 Relax, 167 Focus, 210 Blink segments
+ - b12901155: Successfully loaded 229 Relax, 221 Focus, 21 Blink segments
+ - b12901170: Successfully loaded 216 Relax, 177 Focus, 148 Blink segments
+
+========================================
+Training Model (Test Subject: b12901046) | Train size: 1012, Test size: 596
+ -> Accuracy: 0.733
+
+Confusion Matrix for b12901046:
+              Predicted
+              Relax  Focus  Blink
+Actual Relax    139     80      0
+       Focus     28    139      0
+       Blink      8     43    159
+
+Per-class metrics for b12901046:
+  Relax: Recall=0.635, Precision=0.794
+  Focus: Recall=0.832, Precision=0.531
+  Blink: Recall=0.757, Precision=1.000
+========================================
+Training Model (Test Subject: b12901155) | Train size: 1137, Test size: 471
+ -> Accuracy: 0.907
+
+Confusion Matrix for b12901155:
+              Predicted
+              Relax  Focus  Blink
+Actual Relax    194     35      0
+       Focus      0    221      0
+       Blink      0      9     12
+
+Per-class metrics for b12901155:
+  Relax: Recall=0.847, Precision=1.000
+  Focus: Recall=1.000, Precision=0.834
+  Blink: Recall=0.571, Precision=1.000
+========================================
+Training Model (Test Subject: b12901170) | Train size: 1067, Test size: 541
+ -> Accuracy: 0.678
+
+Confusion Matrix for b12901170:
+              Predicted
+              Relax  Focus  Blink
+Actual Relax    216      0      0
+       Focus    105      3     69
+       Blink      0      0    148
+
+Per-class metrics for b12901170:
+  Relax: Recall=1.000, Precision=0.673
+  Focus: Recall=0.017, Precision=1.000
+  Blink: Recall=1.000, Precision=0.682
+========================================
+
+========================================
+Overall Mean Accuracy: 0.773 ± 0.097
+
+[Relax Class]
+  - Accuracy (Recall): 0.827 (549/664)
+  - Precision: 0.796 (549/690)
+
+[Focus Class]
+  - Accuracy (Recall): 0.642 (363/565)
+  - Precision: 0.685 (363/530)
+
+[Blink Class]
+  - Accuracy (Recall): 0.842 (319/379)
+  - Precision: 0.822 (319/388)
+
+Results saved to 'bci_results_raw_data.png'
